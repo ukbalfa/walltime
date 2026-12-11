@@ -2,6 +2,12 @@
 
 A small, theme-aware clock drawn at the bottom-right of the desktop wallpaper. Walltime runs as an Omarchy shell service and keeps its settings in the user’s Omarchy config directory.
 
+## Screenshot
+
+<img src="assets/settings-overlay.png" alt="Walltime settings overlay" width="360">
+
+*Walltime's settings overlay — summoned from the shell or over IPC.*
+
 ## Features
 
 - 12-hour or 24-hour time, optional seconds, localized AM/PM labels, and Omarchy-localized digits, month, and weekday names.
@@ -36,6 +42,8 @@ Update or remove it with:
 omarchy plugin update walltime.clock
 omarchy plugin remove walltime.clock
 ```
+
+Tagged versions are listed on the [GitHub Releases page](https://github.com/ukbalfa/walltime/releases). See [`CHANGELOG.md`](CHANGELOG.md) for release notes.
 
 Plugins run as unsandboxed QML inside the long-lived Omarchy shell. Review and trust the source before enabling it.
 
