@@ -4,6 +4,7 @@
   "name": "Walltime",
   "version": "1.0.0",
   "author": "Walltime contributors",
+  "license": "MIT",
   "description": "Bottom-right desktop clock on the wallpaper layer with theme/consistent modes, 12h/24h toggle, and auto-hide behind windows",
   "kinds": [
     "service",
