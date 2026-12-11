@@ -101,14 +101,14 @@ From the repository root:
 ```bash
 node --test tests/*.test.js
 omarchy plugin validate .
-TMPDIR=/tmp/opencode tests/run-qml-harness.sh
+tests/run-qml-harness.sh
 ```
 
 The QML harness requires an active Wayland session. It runs a temporary Quickshell config with an isolated `XDG_CONFIG_HOME`, opens the settings overlay briefly, switches its temporary language file to Persian to check live RTL/fallback behavior, then exits. It does not install or enable Walltime in the user’s shell or edit the user’s shell settings. To capture just the settings card while the harness runs:
 
 ```bash
 WALLTIME_HARNESS_CAPTURE=/tmp/walltime-settings.png \
-  TMPDIR=/tmp/opencode tests/run-qml-harness.sh
+  tests/run-qml-harness.sh
 ```
 
 ## License
