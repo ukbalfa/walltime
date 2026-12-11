@@ -4,9 +4,9 @@ A small, theme-aware clock drawn at the bottom-right of the desktop wallpaper. W
 
 ## Screenshot
 
-<img src="assets/settings-overlay.png" alt="Walltime settings overlay" width="360">
+<img src="assets/clock-on-desktop.jpg" alt="Walltime clock on the desktop wallpaper" width="720">
 
-*Walltime's settings overlay — summoned from the shell or over IPC.*
+*Walltime on the desktop wallpaper, bottom-right.*
 
 ## Features
 
@@ -55,6 +55,10 @@ Open the settings overlay with either command:
 omarchy-shell desktop-clock settings
 omarchy-shell shell summon walltime.clock '{}'
 ```
+
+<img src="assets/settings-overlay.png" alt="Walltime settings overlay" width="300">
+
+*Walltime's settings overlay.*
 
 Settings are saved to:
 
