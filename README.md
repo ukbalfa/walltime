@@ -4,7 +4,7 @@ A small, theme-aware clock drawn at the bottom-right of the desktop wallpaper. W
 
 ## Screenshot
 
-<img src="assets/clock-on-desktop.jpg" alt="Walltime clock on the desktop wallpaper" width="720">
+<img src="assets/clock-fullscreen.jpg" alt="Walltime clock on the desktop wallpaper" width="720">
 
 *Walltime on the desktop wallpaper, bottom-right.*
 
