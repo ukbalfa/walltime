@@ -12,6 +12,10 @@ const source = fs.readFileSync(modelPath, "utf8").replace(/^\.pragma library\s*/
 test("IPC handler preserves the desktop-clock target for compatibility", () => {
   assert.match(serviceSource, /IpcHandler\s*\{\s*target:\s*"desktop-clock"/);
 });
+
+test("clock draws above the wallpaper layer so startup map order cannot hide it", () => {
+  assert.match(serviceSource, /WlrLayershell\.layer:\s*WlrLayer\.Bottom/);
+});
 const Model = {};
 vm.createContext(Model);
 vm.runInContext(source, Model, { filename: modelPath });
