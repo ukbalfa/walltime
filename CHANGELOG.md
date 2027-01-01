@@ -4,6 +4,15 @@ All notable changes to Walltime are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- The clock no longer disappears behind the wallpaper when the wallpaper maps
+  after the shell starts. Walltime draws on the shell's Bottom layer, above
+  still and video wallpapers and below normal windows, so map order no longer
+  decides whether it is visible.
+
 ## [1.0.0] - 2026-12-11
 
 First public release of Walltime (`walltime.clock`), an Omarchy shell plugin

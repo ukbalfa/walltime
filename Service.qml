@@ -239,7 +239,11 @@ Item {
       color: "transparent"
       exclusionMode: ExclusionMode.Ignore
       WlrLayershell.namespace: "walltime"
-      WlrLayershell.layer: WlrLayer.Background
+      // Bottom, not Background: the wallpaper is a Background-layer surface
+      // too, so within that layer the clock ends up under it whenever the
+      // wallpaper maps second (a race at startup). Bottom is above the
+      // wallpaper (still or OWE video) and below normal windows.
+      WlrLayershell.layer: WlrLayer.Bottom
       WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
 
       anchors {
